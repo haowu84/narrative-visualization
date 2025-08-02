@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>COVID-19 US Cases</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-annotation/2.5.1/d3-annotation.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>COVID-19 Cases in the U.S.</h1>
+      <p class="intro">
+        Let's take a look at how COVID-19 spread across the United States over four years. 
+        Click through the years below to see how the pandemic unfolded.
+      </p>
+    </header>
+
+    <div class="scene-info">
+      <div id="scene-title" class="scene-title"></div>
+      <div id="scene-description" class="scene-description">
+      </div>
+    </div>
+
+    <div id="controls" class="controls">
+      <button id="prevBtn" class="nav-btn">← Previous</button>
+      <div class="scene-buttons">
+        <button class="slide-btn active" data-scene="0">2020</button>
+        <button class="slide-btn" data-scene="1">2021</button>
+        <button class="slide-btn" data-scene="2">2022</button>
+        <button class="slide-btn" data-scene="3">2023</button>
+      </div>
+      <button id="nextBtn" class="nav-btn">Next →</button>
+    </div>
+
+    <div id="viz" class="visualization"></div>
+
+    <footer>
+      <p>Data source: <a href="https://github.com/nytimes/covid-19-data" target="_blank">The New York Times COVID-19 Dataset</a></p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
